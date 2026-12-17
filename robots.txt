@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saadali-786.github.io/saad-portfolio/sitemap.xml
